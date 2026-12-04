@@ -1,16 +1,15 @@
 {
-  "name": "Deepwoken Cloak",
+  "name": "Hunter's Coat",
   "equippable": true,
   "type": "Arms",
-  "rarity": "Legendary",
-  "set": "Deepwoken",
+  "rarity": "Unique",
+  "set": "Hunter",
   "variants": [
-    "Black",
-    "White"
+    "Dark",
+    "Hunter's Own",
+    "Light"
   ],
-  "talents": [
-    "Blade Dancer"
-  ],
+  "talents": [],
   "innates": {
     "Health": {
       "value": 5,
@@ -25,8 +24,9 @@
     "Rare": 2,
     "Legendary": 1
   },
-  "reqs": "165r TTL",
+  "reqs": "240r TTL",
   "voi": false,
-  "desc": "An ancient cloak of incredible power. Worn by a select few.",
+  "wiki": "Bought from Raudra, the Winged Lion for 25 War Spoils after completing 10 daily quests.",
+  "desc": "...",
   "voi_only": false
 }

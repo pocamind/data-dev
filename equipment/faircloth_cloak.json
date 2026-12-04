@@ -1,0 +1,32 @@
+{
+  "name": "Faircloth Cloak",
+  "equippable": true,
+  "type": "Arms",
+  "rarity": "Legendary",
+  "set": "Faircloth",
+  "variants": [
+    "Black",
+    "White"
+  ],
+  "talents": [
+    "Blade Dancer"
+  ],
+  "innates": {
+    "Health": {
+      "value": 5,
+      "percentage": false
+    },
+    "Posture": {
+      "value": 1,
+      "percentage": false
+    }
+  },
+  "pips": {
+    "Rare": 2,
+    "Legendary": 1
+  },
+  "reqs": "165r TTL",
+  "voi": false,
+  "desc": "An ancient cloak of incredible power. Worn by a select few.",
+  "voi_only": false
+}

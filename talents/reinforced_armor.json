@@ -4,10 +4,8 @@
   "rarity": "Advanced",
   "reqs": "90s FTD",
   "prereqs": [
-    "talent:battle_tendency",
     "talent:braced_collapse",
-    "talent:moving_fortress",
-    "talent:perseverance"
+    "talent:moving_fortress"
   ],
   "additional_info": "Loses 0.8% PEN resistance per point below 90 Fortitude, capping at 10% PEN resistance at 65 Fortitude.",
   "count_towards_talent_total": true,
